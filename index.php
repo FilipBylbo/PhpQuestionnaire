@@ -49,12 +49,16 @@ if (isset($_GET["barva"])) {
 <?php 
 $Body = 0;
 if (isset($_GET["a1"]) and $_GET["a1"] == $num1) {$Body ++;}
+
 if (isset($_GET["a2"]) and $_GET["a2"] == $num2) {$Body ++;}
+
 if (isset($_GET["a3"]) and $_GET["a3"] == $num3) {$Body ++;}
+
 echo "Máš ".$Body. " bodů. <br>" ;
-if ($Body == 1) {echo "Věštec/kyně asi nebudeš.";}
-if ($Body == 2) {echo "Tak to se ti celkem povedlo, stále ale 1 špatná odpověď.";}
-if ($Body == 3) {echo "JAK SE TI TO POVEDLO?!?!?";}
+
+if ($Body == 1) {echo "Věštec/kyně asi nebudeš. <br> <img src = 'Prophet0.jpg'";}
+if ($Body == 2) {echo "Tak to se ti celkem povedlo, stále ale 1 špatná odpověď. <br> <img src = 'Prophet1.jpg'";}
+if ($Body == 3) {echo "JAK SE TI TO POVEDLO?!?!? <br> <img src = 'Prophet2.jpg'";}
 
 ?>
 </body>
